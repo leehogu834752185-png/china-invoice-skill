@@ -1,6 +1,6 @@
 # china-invoice-skill
 
-一个用于 **Google Antigravity** 的全局技能（Skill）：将账单照片或商品清单自动识别、校验金额、匹配 19 位「商品和服务税收分类编码」，经人工核对确认后，直接写入中国电子税务局（数电票）官方 Excel 导入模板并输出到桌面。
+一个用于 **Google Antigravity** 的全局技能（Skill）：将账单照片或商品清单自动识别、校验金额、匹配 19 位「商品和服务税收分类编码」，经人工核对确认后，直接写入中国电子税务局（数电票）官方 Excel 导入模板并输出到桌面。（部分Ai应用可能需要自己手动下载）
 
 ## 包含文件
 
@@ -9,7 +9,7 @@
 
 ## 安装使用
 
-将本仓库克隆到 Antigravity 全局技能目录即可生效：
+将本仓库克隆到 Antigravity 等全局技能目录即可生效：
 
 ```bash
 git clone https://github.com/leehogu834752185-png/china-invoice-skill.git ~/.gemini/config/skills/china-invoice-template
